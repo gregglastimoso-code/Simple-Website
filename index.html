@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hey, I'm here</title>
+<style>
+  :root {
+    --ink: #1c1b19;
+    --paper: #faf7f2;
+    --accent: #3d5a4f;
+    --accent-soft: #e4ece8;
+    --line: #d8d2c6;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Georgia', 'Iowan Old Style', serif;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header {
+    padding: 96px 0 48px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .eyebrow {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 12px;
+    color: var(--accent);
+    margin: 0 0 16px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    line-height: 1.08;
+    margin: 0 0 20px;
+    letter-spacing: -0.01em;
+  }
+
+  .lede {
+    font-size: 19px;
+    color: #4a4740;
+    max-width: 46ch;
+    margin: 0;
+  }
+
+  section {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  section:last-of-type { border-bottom: none; }
+
+  h2 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    margin: 0 0 20px;
+  }
+
+  p { margin: 0 0 16px; color: #33322e; }
+  p:last-child { margin-bottom: 0; }
+
+  .cards {
+    display: grid;
+    gap: 14px;
+  }
+
+  .card {
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+
+  .card strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 4px;
+  }
+
+  .card span {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    color: #4d5f57;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .links a {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 10px 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .links a:hover,
+  .links a:focus-visible {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--paper);
+  }
+
+  footer {
+    padding: 40px 0 80px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    color: #8a857a;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Hello, welcome</p>
+      <h1>I'm building things<br>one page at a time.</h1>
+      <p class="lede">This is a simple little corner of the internet — swap in your name, your work, your links, and make it yours.</p>
+    </header>
+
+    <section>
+      <h2>What I do</h2>
+      <div class="cards">
+        <div class="card">
+          <strong>Thing one</strong>
+          <span>A short line about the first thing you're proud of.</span>
+        </div>
+        <div class="card">
+          <strong>Thing two</strong>
+          <span>A short line about the second thing.</span>
+        </div>
+        <div class="card">
+          <strong>Thing three</strong>
+          <span>A short line about the third thing.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <p>Write a couple sentences here about who you are and what you're into. Keep it honest and a little bit personal — that's what makes a simple page feel like someone actually made it.</p>
+    </section>
+
+    <section>
+      <h2>Find me</h2>
+      <div class="links">
+        <a href="mailto:you@example.com">Email</a>
+        <a href="#">Twitter / X</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 &mdash; made with a little bit of care.
+    </footer>
+  </div>
+
+</body>
+</html>
